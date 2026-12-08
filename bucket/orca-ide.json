@@ -1,17 +1,17 @@
 {
-    "version": "1.4.294",
+    "version": "1.4.297",
     "description": "The next-gen IDE for working with a fleet of parallel agents.",
     "homepage": "https://onorca.dev",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/stablyai/orca/releases/download/v1.4.294/orca-windows-setup.exe#/dl.7z",
-            "hash": "sha512:b39f6886d7bda153ff526dfddeb314103642c48f6f0ce7fc0874cff64e774ae47a9baebbc8adaafc27083e13267820baef2204694cf3c8427303bf800acf8f85",
+            "url": "https://github.com/stablyai/orca/releases/download/v1.4.297/orca-windows-setup.exe#/dl.7z",
+            "hash": "sha512:dd0bb7e7c38216600d5193e138ae9cdc090ae0a118ea107c797af0c744ce4c4f9e429e03c40fda8de9e57e00f0f5993bc8015e6c274c87191d08099f765b48c9",
             "pre_install": "Expand-7zipArchive \"$dir\\`$PLUGINSDIR\\app-64.7z\" \"$dir\""
         },
         "arm64": {
-            "url": "https://github.com/stablyai/orca/releases/download/v1.4.294/orca-windows-setup-arm64.exe#/dl.7z",
-            "hash": "sha512:02fce7616e67fd83b2df79907ba46d082b964d2fbe4878305ba7e6d1f4aa3dd41154fea63b9e38a4db14f0cf44e5ba01de51a589d6f98302d00852745955a868",
+            "url": "https://github.com/stablyai/orca/releases/download/v1.4.297/orca-windows-setup-arm64.exe#/dl.7z",
+            "hash": "sha512:50c80f3d7305bc78a99f0a0a7dd5d9951a33e768770fde59d2d11d74de62bce706d1a229e9f96a345f88672ca6f2b72ec47d6b1615c9912a645944795caef9bd",
             "pre_install": "Expand-7zipArchive \"$dir\\`$PLUGINSDIR\\app-arm64.7z\" \"$dir\""
         }
     },
